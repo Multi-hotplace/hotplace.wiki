@@ -73,3 +73,96 @@ insert into faq(num, title, content) values(faq_sequence.nextval, 'title' || faq
 insert into faq(num, title, content) values(faq_sequence.nextval, 'title' || faq_sequence.nextval, '다음에 또 봬요' || faq_sequence.nextval);
 insert into faq(num, title, content) values(faq_sequence.nextval, 'title' || faq_sequence.nextval, '언제 밥한끼 해요' || faq_sequence.nextval);
 insert into faq(num, title, content) values(faq_sequence.nextval, 'title' || faq_sequence.nextval, '그럼 다음에..' || faq_sequence.nextval);
+------------------------------------------------------------------
+insert into party(party_num, writer_num, title, content, 
+applicants, max, place, time_limit)
+values(par_sequence.nextval, '3', 'title'||par_sequence.nextval, 
+'content'||par_sequence.nextval, '3', '3', '강남구', 
+TO_DATE('2023-07-25 06:30:00','YYYY-MM-DD HH24:MI:SS'));
+insert into party(party_num, writer_num, title, content, 
+applicants, max, place, time_limit)
+values(par_sequence.nextval, '4', 'title'||par_sequence.nextval, 
+'content'||par_sequence.nextval, '0', '4', '강남구', 
+TO_DATE('2023-07-26 06:30:00','YYYY-MM-DD HH24:MI:SS'));
+insert into party(party_num, writer_num, title, content, 
+applicants, max, place, time_limit)
+values(par_sequence.nextval, '5', 'title'||par_sequence.nextval, 
+'content'||par_sequence.nextval, '0', '5', '강남구', 
+TO_DATE('2023-07-27 13:30:00','YYYY-MM-DD HH24:MI:SS'));
+insert into party(party_num, writer_num, title, content, 
+applicants, max, place, time_limit)
+values(par_sequence.nextval, '6', 'title'||par_sequence.nextval, 
+'content'||par_sequence.nextval, '0', '6', '강남구', 
+TO_DATE('2023-07-28 15:30:00','YYYY-MM-DD HH24:MI:SS'));
+insert into party(party_num, writer_num, title, content, 
+applicants, max, place, time_limit)
+values(par_sequence.nextval, '7', 'title'||par_sequence.nextval, 
+'content'||par_sequence.nextval, '0', '7', '강남구', 
+TO_DATE('2023-07-29 16:30:00','YYYY-MM-DD HH24:MI:SS'));
+insert into party(party_num, writer_num, title, content, 
+applicants, max, place, time_limit)
+values(par_sequence.nextval, '8', 'title'||par_sequence.nextval, 
+'content'||par_sequence.nextval, '0', '8', '강남구', 
+TO_DATE('2023-08-01 18:30:00','YYYY-MM-DD HH24:MI:SS'));
+insert into party(party_num, writer_num, title, content, 
+applicants, max, place, time_limit)
+values(par_sequence.nextval, '9', 'title'||par_sequence.nextval, 
+'content'||par_sequence.nextval, '0', '9', '강남구', 
+TO_DATE('2023-07-23 18:30:00','YYYY-MM-DD HH24:MI:SS'));
+insert into party(party_num, writer_num, title, content, 
+applicants, max, place, time_limit)
+values(par_sequence.nextval, '10', 'title'||par_sequence.nextval, 
+'content'||par_sequence.nextval, '2', '10', '강남구', 
+TO_DATE('2023-07-22 17:30:00','YYYY-MM-DD HH24:MI:SS'));
+insert into party(party_num, writer_num, title, content, 
+applicants, max, place, time_limit)
+values(par_sequence.nextval, '3', 'title'||par_sequence.nextval, 
+'content'||par_sequence.nextval, '2', '2', '강남구', 
+TO_DATE('2023-06-28 18:30:00','YYYY-MM-DD HH24:MI:SS'));
+insert into party(party_num, writer_num, title, content, 
+applicants, max, place, time_limit)
+values(par_sequence.nextval, '4', 'title'||par_sequence.nextval, 
+'content'||par_sequence.nextval, '0', '2', '강남구', 
+TO_DATE('2023-06-28 18:30:00','YYYY-MM-DD HH24:MI:SS'));
+------------------------------------------------------------------
+insert into applicants(applicants_num, party_num, user_num, comments, status)
+values(app_sequence.nextval, '1', '4', '자기소개'||app_sequence.nextval, '1');
+insert into applicants(applicants_num, party_num, user_num, comments, status)
+values(app_sequence.nextval, '1', '5', '자기소개'||app_sequence.nextval, '1');
+insert into applicants(applicants_num, party_num, user_num, comments, status)
+values(app_sequence.nextval, '1', '6', '자기소개'||app_sequence.nextval, '1');
+insert into applicants(applicants_num, party_num, user_num, comments, status)
+values(app_sequence.nextval, '8', '7', '자기소개'||app_sequence.nextval, '1');
+insert into applicants(applicants_num, party_num, user_num, comments, status)
+values(app_sequence.nextval, '8', '8', '자기소개'||app_sequence.nextval, '0');
+insert into applicants(applicants_num, party_num, user_num, comments, status)
+values(app_sequence.nextval, '8', '9', '자기소개'||app_sequence.nextval, '1');
+insert into applicants(applicants_num, party_num, user_num, comments, status)
+values(app_sequence.nextval, '1', '5', '자기소개'||app_sequence.nextval, '1');
+insert into applicants(applicants_num, party_num, user_num, comments, status)
+values(app_sequence.nextval, '1', '6', '자기소개'||app_sequence.nextval, '1');
+insert into applicants(applicants_num, party_num, user_num, comments, status)
+values(app_sequence.nextval, '1', '7', '자기소개'||app_sequence.nextval, '2');
+insert into applicants(applicants_num, party_num, user_num, comments, status)
+values(app_sequence.nextval, '4', '7', '자기소개'||app_sequence.nextval, '0');
+------------------------------------------------------------------
+insert into memberreview(memberreview_num, party_num, user_num, writer_num, content, rated)
+values(mre_sequence.nextval, '8', '7', '8', '후기'||mre_sequence.nextval, '2');
+insert into memberreview(memberreview_num, party_num, user_num, writer_num, content, rated)
+values(mre_sequence.nextval, '8', '7', '9', '후기'||mre_sequence.nextval, '3');
+insert into memberreview(memberreview_num, party_num, user_num, writer_num, content, rated)
+values(mre_sequence.nextval, '8', '8', '7', '후기'||mre_sequence.nextval, '4');
+insert into memberreview(memberreview_num, party_num, user_num, writer_num, content, rated)
+values(mre_sequence.nextval, '8', '8', '9', '후기'||mre_sequence.nextval, '5');
+insert into memberreview(memberreview_num, party_num, user_num, writer_num, content, rated)
+values(mre_sequence.nextval, '8', '9', '7', '후기'||mre_sequence.nextval, '3');
+insert into memberreview(memberreview_num, party_num, user_num, writer_num, content, rated)
+values(mre_sequence.nextval, '8', '9', '8', '후기'||mre_sequence.nextval, '5');
+insert into memberreview(memberreview_num, party_num, user_num, writer_num, content, rated)
+values(mre_sequence.nextval, '1', '3', '4', '후기'||mre_sequence.nextval, '5');
+insert into memberreview(memberreview_num, party_num, user_num, writer_num, content, rated)
+values(mre_sequence.nextval, '1', '3', '5', '후기'||mre_sequence.nextval, '5');
+insert into memberreview(memberreview_num, party_num, user_num, writer_num, content, rated)
+values(mre_sequence.nextval, '1', '3', '6', '후기'||mre_sequence.nextval, '5');
+insert into memberreview(memberreview_num, party_num, user_num, writer_num, content, rated)
+values(mre_sequence.nextval, '10', '3', '6', '후기'||mre_sequence.nextval, '5');
